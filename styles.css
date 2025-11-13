@@ -1,0 +1,111 @@
+/* Estilos principales para GlamStudio */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #fff0f6;
+    color: #333;
+}
+
+header {
+    background-color: #ff66a3;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.seccion {
+    padding: 40px;
+    text-align: center;
+}
+
+.seccion h2 {
+    color: #e60073;
+    font-size: 2em;
+}
+
+.seccion p, .seccion ul {
+    max-width: 700px;
+    margin: 10px auto;
+    line-height: 1.6;
+}
+
+.seccion img {
+    width: 80%;
+    max-width: 500px;
+    margin-top: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Galería de productos */
+.galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: #ffe6f2;
+    border-radius: 15px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: #ff99cc;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+footer a {
+    color: white;
+    font-weight: bold;
+}
+
+.copy {
+    margin-top: 10px;
+    font-size: 0.9em;
+    opacity: 0.8;
+}
